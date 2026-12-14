@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="theme-color" content="#0b1f36">
+  <title>GBA Admin | Growth Bridge Advisory</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html"><img src="assets/growth-bridge-logo.png" alt="Growth Bridge Advisory"><span>ADMIN PORTAL</span></a>
+    <div class="top-actions"><span id="lastUpdated">Private workspace</span><button id="logoutButton" class="button button-outline" hidden>Sign out</button></div>
+  </header>
+  <main class="shell">
+    <section id="loginPanel" class="login-card">
+      <p class="eyebrow">GROWTH BRIDGE ADVISORY</p>
+      <h1>Admin sign in</h1>
+      <p class="muted">Sign in to view candidate registrations and business enquiries.</p>
+      <form id="loginForm">
+        <label for="adminPassword">Admin password</label>
+        <input id="adminPassword" type="password" autocomplete="current-password" required minlength="14" placeholder="Enter your admin password">
+        <button class="button button-gold" type="submit" id="loginButton">Sign in <span>↗</span></button>
+        <p id="loginStatus" class="status" role="status" aria-live="polite"></p>
+      </form>
+      <p class="security-note">Authorised access only. Candidate and business information is confidential.</p>
+    </section>
+
+    <section id="dashboard" hidden>
+      <div class="page-heading"><div><p class="eyebrow">MANAGEMENT OVERVIEW</p><h1>Dashboard</h1><p class="muted">A read-only view of records captured through the GBA website.</p></div><button id="refreshButton" class="button button-light">↻ Refresh data</button></div>
+      <div class="stats">
+        <article class="stat-card"><span>Candidate profiles</span><strong id="candidateCount">0</strong><small>Talent network</small></article>
+        <article class="stat-card"><span>Business enquiries</span><strong id="enquiryCount">0</strong><small>Potential opportunities</small></article>
+        <article class="stat-card"><span>New candidate profiles</span><strong id="newCandidateCount">0</strong><small>Status: New</small></article>
+        <article class="stat-card"><span>New enquiries</span><strong id="newEnquiryCount">0</strong><small>Status: New</small></article>
+      </div>
+      <section class="data-card">
+        <div class="toolbar"><div class="tabs" role="tablist"><button class="tab active" data-tab="candidates" role="tab" aria-selected="true">Candidates</button><button class="tab" data-tab="enquiries" role="tab" aria-selected="false">Business enquiries</button></div><input id="searchInput" type="search" placeholder="Search records…" aria-label="Search records"><span id="recordCount" class="record-count"></span></div>
+        <div class="table-wrap"><table><thead id="tableHead"></thead><tbody id="tableBody"><tr><td class="empty">Loading records…</td></tr></tbody></table></div>
+        <p class="table-foot">Showing up to the latest 500 records per category. For full history, use the private Google Sheet.</p>
+      </section>
+      <p id="dashboardStatus" class="status" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <dialog id="detailDialog" class="detail-dialog"><div class="dialog-head"><div><p class="eyebrow">RECORD DETAILS</p><h2 id="detailTitle">Details</h2></div><button id="closeDialog" class="close-button" aria-label="Close">×</button></div><div id="detailContent" class="detail-content"></div></dialog>
+  <script src="admin.js"></script>
+</body>
+</html>

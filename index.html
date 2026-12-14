@@ -22,7 +22,7 @@
       </a>
       <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
       <nav class="nav-links" aria-label="Main navigation">
-        <a href="#about">About</a><a href="#services">What we do</a><a href="#approach">Our approach</a><a href="#insights">Who we support</a>
+        <a href="#about">About</a><a href="#services">What we do</a><a href="#approach">Our approach</a><a href="#insights">Who we support</a><a href="#candidate-registration">Join our talent network</a>
         <a class="nav-cta" href="#contact">Let's talk <span>↗</span></a>
       </nav>
     </div>
@@ -112,6 +112,28 @@
       </div>
     </section>
 
+    <section class="candidate section-pad" id="candidate-registration"><div class="container candidate-grid">
+      <div class="candidate-copy"><div class="eyebrow dark-eyebrow">YOUR NEXT OPPORTUNITY</div><h2>Make your next move<br><em>with confidence.</em></h2><p>Join the Growth Bridge Advisory talent network. Share your experience, skills and preferences so our team can consider you for relevant opportunities.</p><ul><li>Share your professional profile</li><li>Tell us about your skills and availability</li><li>Upload your latest resume securely</li></ul><p class="candidate-note">Registration does not guarantee an interview or placement. Your profile will be reviewed when relevant opportunities arise.</p></div>
+      <form class="contact-form candidate-form" id="candidateForm"><h3 class="form-heading">Candidate registration</h3><p class="form-intro">Complete your profile and attach your latest resume.</p>
+        <div class="form-row"><div><label for="fullName">Full name</label><input id="fullName" name="fullName" autocomplete="name" maxlength="120" required></div><div><label for="candidateEmail">Email address</label><input id="candidateEmail" name="email" type="email" maxlength="254" required></div></div>
+        <div class="form-row"><div><label for="mobile">Mobile number</label><input id="mobile" name="mobile" type="tel" maxlength="30" required></div><div><label for="currentCity">Current city</label><input id="currentCity" name="currentCity" maxlength="120"></div></div>
+        <div class="form-row"><div><label for="currentDesignation">Current designation</label><input id="currentDesignation" name="currentDesignation" maxlength="160"></div><div><label for="currentOrganisation">Current organisation</label><input id="currentOrganisation" name="currentOrganisation" maxlength="160"></div></div>
+        <div class="form-row"><div><label for="totalExperience">Total experience (years)</label><input id="totalExperience" name="totalExperience" type="number" min="0" max="60" step="0.5"></div><div><label for="relevantExperience">Relevant experience (years)</label><input id="relevantExperience" name="relevantExperience" type="number" min="0" max="60" step="0.5"></div></div>
+        <label for="primarySkills">Primary skills</label><input id="primarySkills" name="primarySkills" maxlength="500" required>
+        <label for="secondarySkills">Secondary skills <span class="optional-label">(optional)</span></label><input id="secondarySkills" name="secondarySkills" maxlength="500">
+        <div class="form-row"><div><label for="technologyDomain">Technology / domain</label><input id="technologyDomain" name="technologyDomain" maxlength="160"></div><div><label for="certifications">Certifications <span class="optional-label">(optional)</span></label><input id="certifications" name="certifications" maxlength="300"></div></div>
+        <div class="form-row"><div><label for="availability">Availability</label><select id="availability" name="availability"><option value="">Select</option><option>Immediate</option><option>Within 15 days</option><option>30 days</option><option>60 days</option><option>90 days</option><option>Other</option></select></div><div><label for="workPreference">Work preference</label><select id="workPreference" name="workPreference"><option value="">Select</option><option>On-site</option><option>Hybrid</option><option>Remote</option><option>Flexible</option></select></div></div>
+        <div class="form-row"><div><label for="currentCtc">Current CTC <span class="optional-label">(optional)</span></label><input id="currentCtc" name="currentCtc" maxlength="80"></div><div><label for="expectedCtc">Expected CTC <span class="optional-label">(optional)</span></label><input id="expectedCtc" name="expectedCtc" maxlength="80"></div></div>
+        <label for="preferredLocations">Preferred locations <span class="optional-label">(optional)</span></label><input id="preferredLocations" name="preferredLocations" maxlength="250">
+        <label for="linkedinUrl">LinkedIn profile <span class="optional-label">(optional)</span></label><input id="linkedinUrl" name="linkedinUrl" type="url" maxlength="300" placeholder="https://www.linkedin.com/in/...">
+        <label for="resume">Resume (PDF, DOC or DOCX; maximum 5 MB)</label><input id="resume" name="resume" type="file" accept=".pdf,.doc,.docx" required>
+        <div class="form-row checkbox-pair"><label><input type="checkbox" name="onBench"> Currently on bench</label><label><input type="checkbox" name="servingNotice"> Serving notice</label><label><input type="checkbox" name="activelyExploring"> Actively exploring</label></div>
+        <div class="consent-row"><input id="talentConsent" type="checkbox" required><label for="talentConsent">I voluntarily consent to Growth Bridge Advisory collecting and processing my profile and resume for talent-pool management and consideration for relevant opportunities. My information may be shared with prospective employers only where relevant and appropriately authorised. I may request access, correction or withdrawal of consent.</label></div>
+        <div class="consent-row"><input id="marketingConsent" type="checkbox"><label for="marketingConsent">I would also like to receive optional career and opportunity updates.</label></div>
+        <div class="form-trap" aria-hidden="true"><label for="candidateWebsiteTrap">Leave this field empty</label><input id="candidateWebsiteTrap" name="website" tabindex="-1" autocomplete="off"></div>
+        <button class="button button-gold submit-button" type="submit"><span class="button-label">Register profile</span> <span aria-hidden="true">↗</span></button><p class="form-status" id="candidateFormStatus" role="status" aria-live="polite"></p><small class="form-note">Your resume is stored in a restricted Google Drive folder. Do not submit sensitive identity or financial documents.</small>
+      </form></div></section>
+
     <section class="principles">
       <div class="container principles-grid"><div><div class="eyebrow">OUR COMMITMENT</div><h2>Trust is built<br>into <em>the process.</em></h2></div><div class="principle-list"><p><span>✓</span> Every engagement starts with agreed scope and clear deliverables.</p><p><span>✓</span> Commercial terms, timelines and responsibilities are confirmed before work begins.</p><p><span>✓</span> Client and candidate information is handled with appropriate authorisation and safeguards.</p><p><span>✓</span> AI-assisted outputs are reviewed by a qualified human; AI is not an unreviewed hiring decision-maker.</p></div></div>
     </section>
@@ -123,16 +145,22 @@
           <p class="contact-small">Growth Bridge Advisory<br>Building People. Powering Possibilities.</p>
         </div>
         <form class="contact-form" id="contactForm">
-          <label for="name">Your name</label><input id="name" name="name" autocomplete="name" maxlength="120" placeholder="How should we address you?" required>
-          <label for="email">Work email</label><input id="email" name="email" type="email" autocomplete="email" maxlength="254" placeholder="you@company.com" required>
-          <label for="phone">Phone number <span class="optional-label">(optional)</span></label><input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="30" placeholder="Your contact number">
-          <label for="company">Company <span class="optional-label">(optional)</span></label><input id="company" name="company" autocomplete="organization" maxlength="160" placeholder="Your organisation">
-          <label for="interest">What would you like to discuss?</label><select id="interest" name="service" required><option value="Talent Acquisition & Recruitment">Talent Acquisition & Recruitment</option><option value="HR Advisory & People Processes">HR Advisory & People Processes</option><option value="Recruitment Analytics & Workforce Reporting">Recruitment Analytics & Workforce Reporting</option><option value="Early-Career & Talent Pipeline Programmes">Early-Career & Talent Pipeline Programmes</option><option value="AI-enabled HR & Process Automation">AI-enabled HR & Process Automation</option><option value="Something else">Something else</option></select>
-          <label for="message">A little about your requirement</label><textarea id="message" name="message" rows="4" maxlength="3000" placeholder="Share a few details about the challenge or goal..." required></textarea>
-          <div class="form-trap" aria-hidden="true"><label for="website">Leave this field empty</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
-          <button class="button button-gold submit-button" type="submit"><span class="button-label">Send enquiry</span> <span aria-hidden="true">↗</span></button>
-          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
-          <small class="form-note">Your enquiry is sent securely to our Google Sheets-backed enquiry tracker. We’ll use these details to respond to your request.</small>
+          <h3 class="form-heading">Business enquiry</h3><p class="form-intro">Tell us a little about your organisation and what you need.</p>
+          <label for="companyName">Company name</label><input id="companyName" name="companyName" autocomplete="organization" maxlength="160" required>
+          <label for="companyWebsite">Company website <span class="optional-label">(optional)</span></label><input id="companyWebsite" name="companyWebsite" type="url" maxlength="240" placeholder="https://">
+          <label for="industry">Industry <span class="optional-label">(optional)</span></label><input id="industry" name="industry" maxlength="120">
+          <label for="contactPerson">Contact person</label><input id="contactPerson" name="contactPerson" autocomplete="name" maxlength="120" required>
+          <label for="designation">Your designation <span class="optional-label">(optional)</span></label><input id="designation" name="designation" maxlength="120">
+          <label for="businessEmail">Work email</label><input id="businessEmail" name="email" type="email" autocomplete="email" maxlength="254" required>
+          <label for="businessPhone">Phone number <span class="optional-label">(optional)</span></label><input id="businessPhone" name="phone" type="tel" maxlength="30">
+          <label for="enquiryCategory">What would you like to discuss?</label><select id="enquiryCategory" name="enquiryCategory" required><option value="">Select a service</option><option>Talent Acquisition &amp; Recruitment</option><option>HR Advisory &amp; People Processes</option><option>Recruitment Analytics &amp; Workforce Reporting</option><option>Early-Career &amp; Talent Pipeline Programmes</option><option>AI-enabled HR &amp; Process Automation</option><option>Something else</option></select>
+          <label for="requirementSummary">Requirement summary</label><textarea id="requirementSummary" name="requirementSummary" rows="4" maxlength="3000" required></textarea>
+          <label for="roleSkillDetails">Role / skill details <span class="optional-label">(optional)</span></label><textarea id="roleSkillDetails" name="roleSkillDetails" rows="2" maxlength="1500"></textarea>
+          <div class="form-row"><div><label for="expectedTimeline">Expected timeline <span class="optional-label">(optional)</span></label><input id="expectedTimeline" name="expectedTimeline" maxlength="120"></div><div><label for="budget">Budget <span class="optional-label">(optional)</span></label><input id="budget" name="budget" maxlength="120"></div></div>
+          <div class="consent-row"><input id="privacyConsent" name="privacyConsent" type="checkbox" required><label for="privacyConsent">I have read the Privacy Notice and agree that Growth Bridge Advisory may use these details to respond to my enquiry.</label></div>
+          <div class="form-trap" aria-hidden="true"><label for="businessWebsiteTrap">Leave this field empty</label><input id="businessWebsiteTrap" name="website" tabindex="-1" autocomplete="off"></div>
+          <button class="button button-gold submit-button" type="submit"><span class="button-label">Send enquiry</span> <span aria-hidden="true">↗</span></button><p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          <small class="form-note">Your enquiry is recorded in our restricted enquiry tracker. We use the information to review and respond to your request.</small>
         </form>
       </div>
     </section>
